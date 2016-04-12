@@ -1,8 +1,9 @@
 Name | Hannah Wagner | Gregory Henderson | Kenneth Smith
 :----------:|:----------:|:----------:|:----------:
-__Avatar__ | ![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Fredrik_Reinfeldt_12_Sept_2014.jpg/225px-Fredrik_Reinfeldt_12_Sept_2014.jpg) |  | 
-__Age__ |  |  | 
-__Profession__ |  |  | 
+__Avatar__ | ![](https://s3.amazonaws.com/uifaces/faces/twitter/nuraika/128.jpg) | ![](https://s3.amazonaws.com/uifaces/faces/twitter/tonypeterson/128.jpg) | ![](https://s3.amazonaws.com/uifaces/faces/twitter/glif/128.jpg)
+__Age__ | 30 | 18 | 25
+__Profession__ | Manager for the custom service at Wargaming | Student for IT-Gymnasiet | Programmer at Softronic
+
 ### Hannah Wagner
 
 Hannah Wagner is a 30 years old woman,  she is a single mother with a daughter that is 7 years old. She just got a new job for a small company where she is the manager for the customers service part. She daily works with solving the problems that the customer wants help with. She thinks that the job is too independent for being a custom service. She thinks so because the workers doesn't have a system or app to keep track of how the other workers are doing with their tasks that they are given so she can help her co-workers as much as possible.
