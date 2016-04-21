@@ -30,7 +30,7 @@ Gregory har bytt sin e-mail och vill nu göra det på den här sidan också. Han
 Gregory är inne på sin profil och klickar på sin LOGO/bild för byta sin profilbild. Då får han chansen att ladda upp en bild och använda den.
 
 ### Uppdatera saker om sig själv
-Hannah vill uppdatera fakta om sig själv. Hon klickar på sin LOGO uppe i högra hörnet. Hon får upp en lista där det finns en ”Settings” knapp finns. Hon förs till en ny sida där hon klickar på "Konto" och sen "Byt lösenord". Hon förs till en ny sida där hon får chansen att redigera hennes tel nr, ålder, vilket yrke/ vad hon jobbar med osv.
+Hannah vill uppdatera fakta om sig själv. Hon klickar på sin LOGO uppe i högra hörnet. Hon får upp en lista där det finns en ”Settings” knapp finns. Hon förs till en ny sida där hon klickar på "Konto" och hon förs till en ny sida där hon får chansen att redigera hennes tel nr, ålder, vilket yrke/ vad hon jobbar med osv.
 
 ### Byta lösenord
 Kenneth vill byta lösenord. Han går in på ”Inställningar” och där finns "Byt lösenord". Han förs till en ny sida där han är tvungen att skriva in det nya lösenordet 2 gånger. Han kommer att få ett email  där han ska bekräfta att han ville byta lösenord.
