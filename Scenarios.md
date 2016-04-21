@@ -23,3 +23,14 @@ Eftersom Kenneth inte programmerar själv så vill han dela sin milestone med si
 Hannah har skapat en milestone med sina kollegor och vill ha lite koll på hur det går för dom så hon frågar lite frågor titt som tätt i chatten som finns längst ner på sidan. Hon klickar på meddelande symbolen och då får hon upp ett litet ruta som hon kan se vad som skrivs i chatten.
 När mottagaren får ett meddelande så kommer en notis att dyka upp vid meddelande symbolen. Klickar man på den så poppar chatten upp och man kan se vad t ex Hannah har frågat.
 
+###Byta e-mail
+Gregory har bytt sin e-mail och vill nu göra det på den här sidan också. Han klickar på sin loga/profilbild och då kommer en lista med massor av saker fram där en utav dom är ”Inställningar”. Gregory klickar på inställnings knappen och förs in till en ny sida där man kan ändra sin profil och andra saker. Gregory klickar på ”Profil inställningar” och där finns det en länk som heter, ”Ändra e-mail”. Han skriver in den nya e-mail addressen som ska ersätta den gamla, han klickar på ”Ändra” och så har han bytt e-mail.
+
+### Byta profilbild
+Gregory är inne på sin profil och klickar på sin LOGO/bild för byta sin profilbild. Då får han chansen att ladda upp en bild och använda den.
+
+### Uppdatera saker om sig själv
+Hannah vill uppdatera fakta om sig själv. Hon klickar på sin LOGO uppe i högra hörnet. Hon får upp en lista där det finns en ”Profil” knapp finns. Hon klickar på den och förs till hennes profil sida. Ungefär i mitten så finns det en ”Om” knapp som Hannah klickar på. Hon förs till en ny sida där hon får chansen att redigera hennes tel nr, ålder, vilket yrke/ vad hon jobbar med osv.
+
+### Byta lösenord
+Kenneth vill byta lösenord. Han går in på ”Settings” och klickar på ”Byt lösenord”. Han förs till en ny sida där han är tvungen att skriva in det nya lösenordet 2 gånger. Han kommer att få ett email  där han ska bekräfta att han ville byta lösenord.
